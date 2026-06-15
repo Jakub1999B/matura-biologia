@@ -24,6 +24,8 @@ Umożliwić uczniom szybką, spersonalizowaną informację zwrotną po wklejeniu
 6. Po **3 darmowych sprawdzeniach** aplikacja blokuje kolejne — uczeń może kupić **pakiet 10 sprawdzeń za 29 zł** (Stripe Checkout).
 
 ---
+<img width="1469" height="837" alt="Screenshot 2026-06-15 at 11 28 43 AM" src="https://github.com/user-attachments/assets/bedefd48-92ef-4dbb-83cf-cd53c421e445" />
+
 
 ## Zakres funkcjonalny
 
@@ -37,6 +39,9 @@ Umożliwić uczniom szybką, spersonalizowaną informację zwrotną po wklejeniu
 | Reset hasła | Wysłanie linku resetującego + ustawienie nowego hasła |
 | Wylogowanie | Z każdego miejsca w aplikacji |
 
+<img width="1466" height="834" alt="Screenshot 2026-06-15 at 11 29 13 AM" src="https://github.com/user-attachments/assets/d2bbdac6-a527-46b8-9257-52aa384218e8" />
+
+
 ### Zadania i sprawdzanie
 
 | Funkcja | Opis |
@@ -45,7 +50,15 @@ Umożliwić uczniom szybką, spersonalizowaną informację zwrotną po wklejeniu
 | Lista zadań | Panel ucznia z listą wszystkich zadań |
 | Formularz | Wybór zadania → pole odpowiedzi (max 5000 znaków) → wynik AI |
 | Ocena AI | Claude API — punktacja wg klucza CKE + feedback |
-| Prompt | Konfigurowalny w kodzie — do wspólnego dopracowania |
+| Prompt | Konfigurowalny w kodzie |
+
+<img width="1466" height="828" alt="Screenshot 2026-06-15 at 11 28 17 AM" src="https://github.com/user-attachments/assets/f3f57440-5a81-4d3f-8037-0d43aa0755df" />
+<img width="1466" height="750" alt="Screenshot 2026-06-15 at 11 28 24 AM" src="https://github.com/user-attachments/assets/7c56b9ac-1216-483b-90ca-899b8ba2a3ae" />
+
+
+
+<img width="1457" height="826" alt="Screenshot 2026-06-15 at 11 24 46 AM" src="https://github.com/user-attachments/assets/cbc8196a-8924-48e7-a289-4de1859affaa" />
+
 
 ### Historia
 
@@ -53,6 +66,9 @@ Umożliwić uczniom szybką, spersonalizowaną informację zwrotną po wklejeniu
 |---------|------|
 | Lista sprawdzeń | Data, zadanie, punktacja, podgląd odpowiedzi |
 | Szczegóły | Pełna odpowiedź, ocena, braki, sugestie dopisania |
+
+<img width="1464" height="826" alt="Screenshot 2026-06-15 at 11 24 34 AM" src="https://github.com/user-attachments/assets/625563f9-efe4-466c-993e-961c17e2f505" />
+
 
 ### Monetyzacja (Stripe)
 
@@ -71,6 +87,9 @@ Umożliwić uczniom szybką, spersonalizowaną informację zwrotną po wklejeniu
 |---------|------|
 | Polityka prywatności | Strona RODO — dane, podmioty, prawa użytkownika |
 | Landing | Strona startowa z opisem i CTA rejestracji |
+
+<img width="1470" height="837" alt="Screenshot 2026-06-15 at 11 28 58 AM" src="https://github.com/user-attachments/assets/986715f0-d35e-4975-b8fb-128dbfcd6de2" />
+
 
 ### Wdrożenie i przekazanie
 
